@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Corners | Classic Board Logic Game</title>
+    <meta
+      name="description"
+      content="Play Corners, a classic two-player board logic game. Move all your pieces into the opponent's corner using strategy, jumps, and clever planning."
+    />
+    <meta
+      name="keywords"
+      content="corners board game, strategy board game, two player puzzle game, logic board game, classic checkers style game"
+    />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#2b3a67" />
+    <link rel="icon" type="image/png" href="/grandparcel/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap"
+      rel="stylesheet"
+    />
+    
+    <script type="module" crossorigin src="/grandparcel/commonHelpers3.js"></script>
+    <link rel="modulepreload" crossorigin href="/grandparcel/assets/header-ff70ae21.js">
+    <link rel="stylesheet" href="/grandparcel/assets/header-a5203c84.css">
+  </head>
+  <body>
+    <header class="header">
+  <div class="container header-container">
+    <nav class="nav">
+      <a class="header-logo-link" href="./">
+        <img
+          class="header-logo-img"
+          src="/grandparcel/assets/header-logo-594dd35c.png"
+          alt="Logo"
+          width="44"
+          height="44"
+      /></a>
+      <ul class="nav-list">
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#home">Home</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#about">About</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#gameplay">Rules</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#features">Game Modes</a>
+        </li>
+        <li class="nav-list-item">
+          <a class="nav-list-link" href="./index.html#faq">FAQ</a>
+        </li>
+      </ul>
+      <button class="nav-btn" type="button" aria-label="Open mobile menu">
+        <svg class="menu-icon" width="44" height="44">
+          <use href="/grandparcel/assets/sprite-c4c9958a.svg#icon-menu"></use>
+        </svg>
+      </button>
+      <button class="close-btn" type="button" aria-label="Close mobile menu">
+        <svg class="close-icon" width="44" height="44">
+          <use href="/grandparcel/assets/sprite-c4c9958a.svg#icon-close"></use>
+        </svg>
+      </button>
+    </nav>
+  </div>
+</header>
+
+    <div class="context-menu">
+  <nav class="context-nav">
+    <ul class="context-nav-list">
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#home">Home</a>
+      </li>
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#about">About</a>
+      </li>
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#gameplay">Rules</a>
+      </li>
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#features">Game Modes</a>
+      </li>
+      <li class="context-list-item">
+        <a class="context-list-link" href="./index.html#faq">FAQ</a>
+      </li>
+    </ul>
+  </nav>
+</div>
+
+    <main>
+      <section class="section hero-section" id="home">
+  <div class="hero-bg-wrapper">
+    <div class="container hero-container">
+      <div class="hero-content-wrapper">
+        <div class="hero-text-wrapper">
+          <h1 class="hero-main-title">Corners</h1>
+          <p class="hero-subtitle">
+            Beat your opponent and get to their corner first!
+          </p>
+          <p class="hero-text">
+            Corners is a classic board logic game for two players where
+            strategy, planning, and clever movement determine the winner.<br />
+            Your mission is simple: move all of your pieces into the opponent’s
+            corner before they do the same to you. But every move matters, and
+            the path to victory requires careful thinking.<br />
+            Plan your jumps. Control the board. Reach the corner first.
+          </p>
+          <picture>
+            <source
+              srcset="/grandparcel/assets/hero-img-desk-325b0346.png "
+              media="(min-width: 1440px)"
+              width="544"
+              height="485" />
+            <source
+              srcset="/grandparcel/assets/hero-img-desk-325b0346.png "
+              width="233"
+              height="207" />
+            <img
+              class="hero-img"
+              src="/grandparcel/assets/hero-img-desk-325b0346.png"
+              alt="Screenshot of the game"
+              width="233"
+              height="207"
+          /></picture>
+          <a
+            class="hero-btn"
+            target="_blank"
+            href="https://play.google.com/store/apps/details?id=com.vanargames.Corners&hl=en&gl=us"
+            rel="noopener noreferrer"
+            aria-label="Download on Google Play"
+          >
+            <img
+              class="hero-playstore-img"
+              src="/grandparcel/assets/playstore-2fe6cbfc.png"
+              alt="Logo"
+              width="180"
+              height="57"
+          /></a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section about-section" id="about">
+  <div class="about-bg-wrapper">
+    <div class="container about-container">
+      <div class="about-content-wrapper">
+        <div class="about-text-wrapper">
+          <h2 class="section-title about-title">About</h2>
+          <p class="about-text">
+            Corners'll really make you think - you've gotta plan your moves way
+            ahead of time if you want any chance of winning. Each player begins
+            with their pieces positioned in their own corner of the board. The
+            objective is to transfer all pieces into the opponent’s corner
+            faster than your rival.<br />
+            Players move one piece per turn, but pieces can jump over both their
+            own and their opponent’s pieces. You can actually chain these jumps
+            together, which is pretty cool - once you get the hang of it, you
+            can zip across the board in no time.<br />
+            Think ahead and you'll win faster.
+          </p>
+        </div>
+        <picture>
+          <source
+            srcset="/grandparcel/assets/about-img-desk-3ea7a86a.png "
+            media="(min-width: 1440px)"
+            width="481"
+            height="431" />
+          <source
+            srcset="/grandparcel/assets/about-img-desk-3ea7a86a.png "
+            width="343"
+            height="307" />
+          <img
+            class="about-img"
+            src="/grandparcel/assets/about-img-desk-3ea7a86a.png"
+            alt="Screenshot of the game"
+            width="343"
+            height="307"
+            loading="lazy"
+        /></picture>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section gameplay-section" id="gameplay">
+  <div class="gameplay-bg-wrapper">
+    <div class="container gameplay-container">
+      <div class="gameplay-content-wrapper">
+        <div class="gameplay-text-wrapper">
+          <h2 class="section-title gameplay-title">How It Works</h2>
+          <p class="gameplay-text">
+            The mechanics are simple but offer deep tactical possibilities.
+          </p>
+          <ul class="gameplay-list">
+            <li class="gameplay-list-item">
+              <p class="gameplay-item-text">Move one piece per turn.</p>
+            </li>
+            <li class="gameplay-list-item">
+              <p class="gameplay-item-text">
+                Pieces can move to any adjacent empty cell.
+              </p>
+            </li>
+            <li class="gameplay-list-item">
+              <p class="gameplay-item-text">
+                Pieces can jump over other pieces horizontally or vertically.
+              </p>
+            </li>
+            <li class="gameplay-list-item">
+              <p class="gameplay-item-text">
+                Multiple jumps are allowed in one move.
+              </p>
+            </li>
+            <li class="gameplay-list-item">
+              <p class="gameplay-item-text">
+                Players can stop a jump chain at any moment.
+              </p>
+            </li>
+          </ul>
+          <p class="gameplay-text">
+            The winner is the player who moves all their pieces into the
+            opponent’s corner first.<br />
+            If both players complete the move in the same number of turns, the
+            game ends in a draw.
+          </p>
+        </div>
+        <picture>
+          <source
+            srcset="/grandparcel/assets/gameplay-img-desk-70b675f6.png "
+            media="(min-width: 1440px)"
+            width="352"
+            height="506" />
+          <source
+            srcset="/grandparcel/assets/gameplay-img-desk-70b675f6.png "
+            width="343"
+            height="492" />
+          <img
+            class="gameplay-img"
+            src="/grandparcel/assets/gameplay-img-desk-70b675f6.png"
+            alt="Screenshot of the game"
+            width="343"
+            height="492"
+            loading="lazy"
+        /></picture>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section features-section" id="features">
+  <div class="features-bg-wrapper">
+    <div class="container features-container">
+      <div class="features-content-wrapper">
+        <div class="features-text-wrapper">
+          <h2 class="section-title features-title">Game Modes</h2>
+          <ul class="features-list">
+            <li class="features-list-item">
+              <div class="features-icon-wrapper">
+                <svg class="features-icon" width="32" height="32">
+                  <use href="/grandparcel/assets/sprite-c4c9958a.svg#icon-modes1"></use>
+                </svg>
+              </div>
+              <h3 class="features-item-title">Single Player</h3>
+              <p class="features-item-text">
+                Challenge the phone and test your logic against the AI opponent.
+              </p>
+            </li>
+            <li class="features-list-item">
+              <div class="features-icon-wrapper">
+                <svg class="features-icon" width="32" height="32">
+                  <use href="/grandparcel/assets/sprite-c4c9958a.svg#icon-modes2"></use>
+                </svg>
+              </div>
+              <h3 class="features-item-title">Two Player Mode</h3>
+              <p class="features-item-text">
+                Play against a friend on the same device and enjoy a classic
+                competitive board game experience.
+              </p>
+            </li>
+          </ul>
+          <p class="features-text">
+            Solo or with friends, no two games are the same.
+          </p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+      <section class="section faq-section" id="faq">
+  <div class="faq-bg-wrapper">
+    <div class="container faq-container">
+      <div class="faq-content-wrapper">
+        <h2 class="section-title faq-title">FAQ</h2>
+        <ul class="faq-list">
+          <li class="faq-list-item">
+            <button class="faq-top-text-btn">
+              <span class="faq-btn-text">Can I play Corners alone?</span>
+              <span class="faq-toggle-symbol"
+                ><svg class="faq-icon" width="28" height="28">
+                  <use href="/grandparcel/assets/sprite-c4c9958a.svg#icon-plus"></use></svg
+              ></span>
+            </button>
+            <p class="faq-bottom-text">
+              Yes, the game includes a single-player mode where you can compete
+              against the phone. It's a great way to practice and get better at
+              thinking ahead. The computer's tough but won't crush beginners.
+            </p>
+          </li>
+          <li class="faq-list-item">
+            <button class="faq-top-text-btn">
+              <span class="faq-btn-text"
+                >Can two people play on the same device?</span
+              >
+              <span class="faq-toggle-symbol"
+                ><svg class="faq-icon" width="28" height="28">
+                  <use href="/grandparcel/assets/sprite-c4c9958a.svg#icon-plus"></use></svg
+              ></span>
+            </button>
+            <p class="faq-bottom-text">
+              Yes, Corners supports two-player mode on the same device. This
+              allows friends or family members to compete directly against each
+              other. It's just like playing the old-school board game version
+              with a friend.
+            </p>
+          </li>
+          <li class="faq-list-item">
+            <button class="faq-top-text-btn">
+              <span class="faq-btn-text">
+                Are multiple jumps allowed in one move?</span
+              >
+              <span class="faq-toggle-symbol"
+                ><svg class="faq-icon" width="28" height="28">
+                  <use href="/grandparcel/assets/sprite-c4c9958a.svg#icon-plus"></use></svg
+              ></span>
+            </button>
+            <p class="faq-bottom-text">
+              Yes, pieces can perform multiple jumps in a single turn. You can
+              jump over both your own pieces and your opponent’s pieces.
+              However, you can choose to stop the chain of jumps whenever you
+              want.
+            </p>
+          </li>
+          <li class="faq-list-item">
+            <button class="faq-top-text-btn">
+              <span class="faq-btn-text"
+                >Can I customize the board appearance?</span
+              >
+              <span class="faq-toggle-symbol"
+                ><svg class="faq-icon" width="28" height="28">
+                  <use href="/grandparcel/assets/sprite-c4c9958a.svg#icon-plus"></use></svg
+              ></span>
+            </button>
+            <p class="faq-bottom-text">
+              Yes, the game offers several visual styles and board backgrounds.
+              You can choose different piece styles such as checkers, gradient
+              balls, or textured balls. Make it look however you want.
+            </p>
+          </li>
+          <li class="faq-list-item">
+            <button class="faq-top-text-btn">
+              <span class="faq-btn-text"
+                >Can I save my progress during a game?</span
+              >
+              <span class="faq-toggle-symbol"
+                ><svg class="faq-icon" width="28" height="28">
+                  <use href="/grandparcel/assets/sprite-c4c9958a.svg#icon-plus"></use></svg
+              ></span>
+            </button>
+            <p class="faq-bottom-text">
+              Yes, matches can be saved at any moment and loaded later. This
+              allows you to continue long games without losing progress. High
+              scoring matches can also appear in the game’s record table.
+            </p>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+    </main>
+    <footer class="footer" id="footer">
+  <div class="footer-bg-wrapper">
+    <div class="container footer-container">
+      <div class="footer-content-wrapper">
+        <nav class="footer-nav">
+          <ul class="footer-list">
+            <li class="footer-list-item">
+              <a class="footer-link" href="./privacy-policy.html"
+                >Privacy Policy</a
+              >
+            </li>
+            <li class="footer-list-item">
+              <a class="footer-link" href="./terms-and-conditions.html"
+                >Terms and Conditions</a
+              >
+            </li>
+          </ul>
+        </nav>
+        <p class="footer-bottom-text">
+          © 2026 grandparcel.site. All rights reserved.
+        </p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+
+    
+  </body>
+</html>
