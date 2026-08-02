@@ -12,7 +12,7 @@
 
   @include media(desktop) {
     padding-top: 80px;
-    padding-bottom: 80px;
+    padding-bottom: 50px;
     max-width: 1440px;
   }
 }
@@ -28,67 +28,87 @@
 }
 
 .features-content-wrapper {
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
-
   @include media(desktop) {
-    flex-direction: row;
-    justify-content: space-between;
   }
 }
 
 .features-text-wrapper {
   @include media(desktop) {
-    max-width: 544px;
   }
 }
 
 .features-list {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 32px;
 
   @include media(desktop) {
+    flex-direction: row;
+    justify-content: center;
+    align-items: stretch;
   }
 }
 
 .features-list-item {
+  background: #43729c;
+  border: 1px solid #1fffff;
+  border-radius: 4px;
+  padding: 31px;
+
+  @include media(desktop) {
+    width: 100%;
+    max-width: 544px;
+  }
+}
+
+.features-icon-wrapper {
+  background: rgba(249, 164, 7, 0.1);
+  border-radius: 32px;
+  min-width: 64px;
+  width: 64px;
+  height: 64px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 24px;
+
   @include media(desktop) {
   }
 }
 
 .features-item-title {
-  font-family: 'Inter', sans-serif;
-  font-weight: 600;
-  font-size: 18px;
-  line-height: 1.5;
-  color: #fe5700;
-  margin-bottom: 4px;
+  font-family: 'Outfit', sans-serif;
+  font-weight: 500;
+  font-size: 24px;
+  line-height: 1.3;
+  color: #fcffff;
+  margin-bottom: 12px;
 
   @include media(desktop) {
-    font-size: 20px;
+    font-size: 28px;
   }
 }
 
 .features-item-text {
-  font-family: 'Inter', sans-serif;
+  font-family: 'Outfit', sans-serif;
   font-weight: 400;
-  font-size: 16px;
+  font-size: 18px;
   line-height: 1.5;
-  color: #1e2838;
+  color: #1fffff;
+  opacity: 0.9;
 
   @include media(desktop) {
-    font-size: 18px;
   }
 }
 
-.features-img {
-  margin-left: auto;
-  margin-right: auto;
+.features-text {
+  font-family: 'Outfit', sans-serif;
+  font-weight: 400;
+  font-size: 18px;
+  line-height: 1.5;
+  color: #fff;
+  margin-top: 48px;
 
   @include media(desktop) {
-    min-width: 543px;
-    margin: 0;
   }
 }
